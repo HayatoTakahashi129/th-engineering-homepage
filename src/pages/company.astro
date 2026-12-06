@@ -22,12 +22,24 @@ import { site } from "../data/site";
             <dd class="text-sm text-subtext">{site.legalName}</dd>
           </div>
           <div class="flex flex-col gap-1 border-b border-gray-100 pb-4 md:flex-row md:gap-8">
+            <dt class="w-36 shrink-0 text-sm font-semibold text-text">英語表記</dt>
+            <dd class="text-sm text-subtext" lang="en">{site.legalNameEn}</dd>
+          </div>
+          <div class="flex flex-col gap-1 border-b border-gray-100 pb-4 md:flex-row md:gap-8">
             <dt class="w-36 shrink-0 text-sm font-semibold text-text">事業内容</dt>
             <dd class="text-sm text-subtext">
               <ul class="space-y-1">
                 <li>システム開発支援</li>
                 <li>技術戦略支援</li>
                 <li>IT教育事業</li>
+                <li>
+                  自社プロダクト「<a
+                    href="https://draftcut.jp/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-accent hover:text-blue-600 transition">draftcut</a
+                  >」（動画編集アプリ）の開発・提供
+                </li>
               </ul>
             </dd>
           </div>

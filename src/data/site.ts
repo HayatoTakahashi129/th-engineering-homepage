@@ -1,6 +1,7 @@
 export const site = {
   siteName: "TH ENGINEERING",
   legalName: "合同会社THエンジニアリング",
+  legalNameEn: "TH ENGINEERING, LIMITED LIABILITY COMPANY",
   baseUrl: (import.meta.env.SITE || "https://th-engineering.jp").replace(
     /\/$/,
     ""
